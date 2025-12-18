@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Js Question Prac</title>
+  </head>
+  <body>
+    <script>
+      //Iterating Over Arrays using - [For Loop , forEach ] revision karna hai ye topi js me
+
+      let fruit = ["apple", "banana", "mango"];
+
+      // 2️⃣ Iterating using for loop (Old but powerful)
+
+      // for (initialization; condition; increment/decrement) {
+      //   // code
+      // }
+      fruit.push("grapes");
+      fruit.push("orange");
+      fruit.pop(); //removes last element
+      fruit.shift(); //removes first element
+      fruit.unshift("kiwi"); //adds element at first position
+      fruit[1] = "watermelon"; //modifies element at index 1
+      fruit.splice(2, 0, "pineapple"); //adds element at index 2 without removing any element
+      fruit.splice(3, 1); //removes 1 element at index 3
+      fruit.sort(); //sorts the array in ascending order
+      fruit.reverse(); //reverses the array
+
+      //here-->
+      for (let i = 0; i < fruit.length; i++) {
+        console.log(fruit[i]);
+      }
+
+      //filter method, map method, reduce method ye 3 topi js me revision karna hai
+
+      //filter method
+      let numbers=[1,2,3,4,5,6,7,8,9,10];
+      let evenNumbers=numbers.filter(function(num){
+        return num%2===0;
+      });
+
+  
+
+      //map method
+      let oddnumber=numbers.map(function(num){
+       if(num !==0){
+        return num;
+       }
+       return null
+      })
+    console.log(evenNumbers)
+    console.log(oddnumber)
+
+
+
+    //topic par ate hai::::
+    //3️⃣ Iterating using forEach() (Modern & clean)
+
+    fruit.forEach(function(value,index,array){
+        console.log(value,index)
+    })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>

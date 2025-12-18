@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>'Your Grade is C and Your Marks of',subjects,'is',marks</title>
+  </head>
+  <body>
+    <script>
+      //Q1
+      //   let a = BigInt(prompt("Enter The Value Of A"));
+      //   let b = BigInt(prompt("Enter The Value Of B"));
+      //   let c = BigInt(prompt("Enter The Value Of C"));
+
+      //     if(a>b && a>c){
+      //         console.log('A is Greater')
+      //     }
+      //     else if(b>a && b>c){
+      //         console.log('B is Greater')
+      //     }
+      //     else{
+      //         console.log('C is Greater')
+      //     }
+
+      // //Q2
+      // for(let i=0;i<=10;i++){
+      //     if(i===5){
+      //          continue;
+      //     }
+      //     console.log(i);
+      // }
+
+      // //Q3
+      //  for(let i=1;i<=10;i++){
+      //     if(i===7){
+      //          break;
+      //     }
+      //     console.log(i);
+      // }
+
+      // //Q4
+      // for(let i=1;i<=5;i++){
+      //     let line='';
+      //     for(let j=1;j<=i;j++){
+      //         line+='*';
+      //     }
+      //     console.log(line);
+      // }
+
+      //Q5
+      //discount system
+let paybleAmount = Number(prompt("Enter The Payable Amount"));
+let discount = 0;
+
+// yaha tum user se bhi puch sakte ho, abhi ke liye fixed:
+let isMember = true;
+
+if (isMember) {
+  // Member hai
+  if (paybleAmount >= 1000) {
+    discount = paybleAmount * 0.2;
+    console.log(
+      "You Got 20% Discount and net payable amount is",
+      paybleAmount - discount
+    );
+  } else {
+    // yaha paybleAmount < 1000 hi bachega
+    discount = paybleAmount * 0.1;
+    console.log(
+      "You Got 10% Discount and net payable amount is",
+      paybleAmount - discount
+    );
+  }
+} else {
+  // Member nahi hai
+  if (paybleAmount >= 2000) {
+    discount = paybleAmount * 0.05;
+    console.log(
+      "You Got 5% Discount and net payable amount is",
+      paybleAmount - discount
+    );
+  } else {
+    console.log(
+      "No Discount Applied and net payable amount is",
+      paybleAmount
+    );
+  }
+}
+
+    </script>
+  </body>
+</html>

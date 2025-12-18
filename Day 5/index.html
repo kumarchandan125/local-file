@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object in js</title>
+  </head>
+  <body>
+    <script>
+            let student = {
+              name: "chandan",
+              marks: [50, 60, 70],
+
+              getAverage: function () {
+                let sum = 0;
+                for (let i = 0; i < this.marks.length; i++) {
+                  sum += this.marks[i];
+                }
+                return sum / this.marks.length;
+              },
+            };
+            console.log(student.getAverage());
+
+            //Question 2️⃣ (Medium)
+
+            // Object ke andar object (nested object) banao aur values access karo.
+
+            let user = {
+              name: "Ankit",
+              address: {
+                city: "Ranchi",
+                state: "Jharkhand",
+              },
+            };
+
+            console.log(user.address.city);
+            console.log(user.address.state);
+
+            //Question 3️⃣ (Medium–Heavy)
+            //Object ke saare values ka sum nikalo (only numbers).
+
+            let data = {
+              a: 10,
+              b: 20,
+              c: "hello",
+              d: 30,
+            };
+
+            let sum = 0;
+            for (let key in data) {
+              if (typeof data[key] === "number") {
+                sum += data[key];
+              }
+            }
+
+            console.log(sum);
+
+            //4️⃣ (Heavy)
+            // Object me se sabse bada number value find karo.
+
+            let score={
+              math:85,
+              science:92,
+              english:78,
+              hindi:88
+            }
+
+            let max=-Infinity;
+            let subject='';
+            for(let key in score){
+              if(score[key]>max){
+                max=score[key];
+                subject=key;
+              }
+            }
+
+            console.log(subject,max);
+
+//Question 5️⃣ (Heavy 🔥)
+//Ek object banao jo bank account simulate kare:
+    
+    let bankAccount={
+      balance:1000,
+
+      deposite:function(amount){
+        this.balance+=amount;
+        console.log('Deposited',amount);
+        console.log('Your Aval Balance is-- ',this.balance);
+      },
+
+      withdraw:function(amount){
+        if(amount<=this.balance){
+          this.balance-=amount;
+        console.log('Withdrawn',amount);
+        console.log('You successfully withdraw from your account')
+        }
+        else{
+          console.log('Insufficient Balance');
+        }
+        console.log('Balance :',this.balance);
+      }
+      
+    }
+
+    bankAccount.deposite(100000);
+    bankAccount.withdraw(50000);
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    </script>
+  </body>
+</html>

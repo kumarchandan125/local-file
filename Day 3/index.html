@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //Set 1: Arrays (8 questions)
+      // Even numbers filter karo
+      // Max element find karo
+      // Array reverse (without reverse)
+      // Remove duplicates
+      // Sum of array
+      // Second largest element
+      // Rotate array by k steps
+      // Count frequency of elements
+
+
+
+
+      // Even numbers filter karo
+
+        //Q1
+        let arr=[1,2,3,4,5,6,7,8,9,10];
+        let even=[];
+
+        for(let i=0;i<arr.length;i++){
+            if(arr[i]%2===0){
+                even.push(arr[i]);
+            }
+        }
+
+        console.log('Your All Numbers',arr)
+        console.log('Even Numbers are:',even)
+
+        //Q2
+        let arr2=[11,22,33,44,55,66];
+        let result=[];
+
+        for(let num of arr2){
+            if(num%2===0){
+                result.push(num)
+            }
+        }
+        console.log('Even Numbers using for..in:',result)
+
+        //Q3(for in loop)
+        let arr3=[5,10,15,20,25,30];
+        let even3=[];
+        for(let index in arr3){
+            if(arr3[index]%2===0){
+                even3.push(arr3[index])
+            }
+        }
+        console.log('Even Numbers using for..in:',even3)
+
+        //Q4(Count even numbers)
+        let arr4=[1,2,3,4,5,6,7,8,9,10];
+        let count=[];
+
+        for(let num of arr4){
+            if(num%2===0){
+                count++;
+            }
+        }
+        console.log('Your Count is',count);
+
+
+        // Max element find karo
+        //Q1
+
+        let arr5=[33,34,43,5654,65,46,3453256];
+        let max=arr[0];
+
+        for(let i=1;i<arr5.length;i++){
+            if(arr5[i]>max){
+                max=arr5[i];
+            }
+        }
+        console.log(max)
+
+        //Q2(Negative numbers)
+
+        let arr6=[-10,-5,-2,-20];
+
+        let max2=arr6[0];
+
+        for(let i=1;i<arr6.length;i++){ //for loop
+            if(arr6[i]>max2){
+                max2=arr6[i];
+            }
+        }
+        console.log(max2)
+
+
+        //for of loop
+
+        for(let num of arr6){
+            if(num>max2){
+                max2=num;
+            }
+        }
+
+        console.log('for of loop wala',max2)
+
+        //3(Max + index)
+
+        let arr7=[5,10,20,54,65];
+        let max3=arr7[0];
+        let index=0;
+
+
+        for(let i=1;i<arr7.length;i++){
+            if(arr7[i]>max3){
+                max3=arr7[i];
+                index=i;
+            }
+        }
+        console.log(max3,index)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>

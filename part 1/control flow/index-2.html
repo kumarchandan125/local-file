@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loops</title>
+  </head>
+  <body>
+    <script>
+      //Q1
+      for (let i = 1; i <= 10; i++) {
+        console.log(i);
+      }
+
+      //Q2
+
+      let n = 5;
+      while (n >= 1) {
+        console.log(n);
+        n--;
+      }
+
+      //Q3
+
+      // let day =Number( prompt("Enter your days number"));
+
+      // switch (day) {
+      //   case 1:
+      //     console.log("Monday");
+      //     break;
+      //   case 2:
+      //     console.log("Tuesday");
+      //     break;
+      //   case 3:
+      //     console.log("Wednesday");
+      //     break;
+      //   case 4:
+      //     console.log("Thursday");
+      //     break;
+      //   case 5:
+      //     console.log("Friday");
+      //     break;
+      //   case 6:
+      //     console.log("Saturday");
+      //     break;
+      //   case 7:
+      //     console.log("Sunday");
+      //     break;
+      //   default:
+      //     console.log("Invalid input");
+      // }
+
+
+      //Q4
+      let sum=0;
+      for(let i=1;i<=10;i++){
+        sum+=i;
+      }
+
+      console.log(sum);
+
+
+      //Q5
+      // let username='admin';
+      // let password=1234;
+      // let inputUsername= prompt('Enter username');
+      // let inputPass=Number(prompt('Enter Password'));
+
+      // if(inputUsername===username && inputPass===password){
+      //     console.log('Login Successful')
+      // }
+      // else{
+      //   console.log('Invalid Credentials');
+      // }
+
+
+      //Q6
+      // let age=Number(prompt('Enter Your Age'));
+      // let hasID=true;
+      // if(age>=18 && hasID){
+      //   console.log('Allowed');
+      // }
+      // else{
+      //   console.log('Not Allowed');
+      // }
+
+
+      //Q7
+      // let num=Number(prompt('Enter a number'));
+      // if(num>0){
+      //   console.log('Positive')
+      // }
+      // else if(num<0){
+      //   console.log('Negative and number is ----5',num)
+      // }
+      // else{
+      //   console.log('The Number is Zero');
+      // }
+
+
+
+      //Q8
+        // let i=0;
+        // do{
+        //   console.log('Hello');
+        //   i++;
+        // }while(i<5);
+
+
+        //Q9
+        let marks=Number(prompt('Enter Your Total Marks'))
+        let subjects=prompt('Enter Your Subject Name')
+
+        if(marks>=90){
+          console.log('Your Grade is A and Your Marks of',subjects,'is',marks)
+        }
+        else if(marks>=75){
+          console.log('Your Grade is B and Your Marks of',subjects,'is',marks)
+        }
+        if(marks>=60){
+          console.log('Your Grade is C and Your Marks of',subjects,'is',marks)
+        }
+        else{
+          console.log('You are Fail and Your Marks of',subjects,'is',marks)
+        }
+       
+    </script>
+  </body>
+</html>
